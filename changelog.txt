@@ -1,0 +1,17 @@
+*** Changelog ***
+
+= 2.0.0 - 2026.07.20 =
+* New      -  EPC/SPC QR code implemented for Invoice, Prepayment, and Invoice with payment guarantee payments
+* New      -  Implemented Account Holder field for Direct Debit SEPA, and Direct Debit SEPA with payment guarantee, in compliance with Verification of Payee (VoP) regulations
+* New      -  Implemented Online bank transfer, Direct Debit ACH, Alipay, Blik, Mbway, Trustly, WechatPay, and TWINT payments
+* Fix      -  Compatibility for Drupal 10 & Drupal 11 series
+* Fix      -  Error displayed on the order history page for orders placed using the default payment method
+* Fix      -  Incorrect redirection to the success page during credit card 3D Secure processing
+* Enhanced     -  Built-in Sub-Resource Integrity (SRI) integrated for JavaScript files to improve security for preventing unauthorized modifications
+* Enhanced     -  Optimized the Callback/Webhook process for fetching Dynamic IP
+* Enhanced     -  Offering Guarantee payments to B2B customers in Switzerland
+* Enhanced     -  iDEAL payment logo and title to iDEAL | Wero
+* Enhanced     -  Optimized order status handling for the shop order workflow
+* Removed      -  Sofort, giropay, and Barzahlen/viacash payments
+
+
