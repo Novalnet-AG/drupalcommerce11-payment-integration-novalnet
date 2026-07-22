@@ -4,6 +4,8 @@ The Drupal Commerce 10 & 11 Payment module by Novalnet provides a secure integra
 ## Integration requirements
 Novalnet <a href= "https://www.novalnet.de/"> merchant account </a> is required for processing payments through the Drupal Commerce Payment Gateway from Novalnet. The module is available for the drupal 10.3.0-10.6.12 and 11.0.0-11.4.3 and commerce 3.0.0-3.3.6 versions in the following languages: EN & DE are supported by Novalnet.
 
+More information about these can be found <a href= "https://www.novalnet.de/integration/kostenlose-drupal-commerce-11-shop-system-module-fuer-online-payment"> here </a>
+
 ## Key features of Drupal Commerce payment module
 * Easy configuration for all payment methods
 * One platform for all relevant payment types and related services
